@@ -3,7 +3,7 @@
 Airspace Monitor MCP — MEOK AI Labs. Drone/aircraft airspace compliance, no-fly zones, NOTAM alerts."""
 
 import sys, os
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, math
 from datetime import datetime, timezone, timedelta
